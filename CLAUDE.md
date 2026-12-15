@@ -15,7 +15,7 @@
 
 - `docs/specs/2026-11-12-purchase-log-design.md`: numbered decisions. Add new behaviour there as a new numbered decision.
 - `PRODUCT.md`: product principles.
-- `.impeccable/surfaces/src-app-tsx.md` and the chosen sketches in `.impeccable/mocks/decision/`: the visual system ("Gallery wall").
+- `DESIGN.md`: the visual system ("Gallery wall").
 
 ## Architecture
 
